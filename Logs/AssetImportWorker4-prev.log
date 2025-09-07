@@ -1,0 +1,549 @@
+Using pre-set license
+Built from '2023.2/staging' branch; Version is '2023.2.13f1 (70197a359f36) revision 7346554'; Using compiler version '193431935'; Build Type 'Release'
+OS: 'Windows 10  (10.0.19045) 64bit Professional' Language: 'en' Physical Memory: 7985 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1, IsPro: 1
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\2023.2.13f1\Editor\Unity.exe
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorker4
+-projectPath
+C:/Users/Noureen/Final project
+-logFile
+Logs/AssetImportWorker4.log
+-srvPort
+51135
+-job-worker-count
+5
+-background-job-worker-count
+8
+-asset-garbage-collectors
+1
+Successfully changed project path to: C:/Users/Noureen/Final project
+C:/Users/Noureen/Final project
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gfx=262144"
+Player connection [14492] Host "[IP] 192.168.181.1 [Port] 0 [Flags] 2 [Guid] 1939546853 [EditorId] 1939546853 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-QTRG550) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" joined multi-casting on [225.0.0.222:54997]...
+Player connection [14492] Host "[IP] 192.168.181.1 [Port] 0 [Flags] 2 [Guid] 1939546853 [EditorId] 1939546853 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-QTRG550) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" joined alternative multi-casting on [225.0.0.222:34997]...
+JobSystem: Creating JobQueue using job-worker-count value 5
+[Physics::Module] Initialized MultithreadedJobDispatcher with 5 workers.
+Library Redirect Path: Library/
+Refreshing native plugins compatible for Editor in 38.38 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Initialize engine version: 2023.2.13f1 (70197a359f36)
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/2023.2.13f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/Users/Noureen/Final project/Assets
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: NVIDIA GeForce GTX 1650 (ID=0x1f99)
+    Vendor:   NVIDIA
+    VRAM:     3962 MB
+    Driver:   30.0.15.1272
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/2023.2.13f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/2023.2.13f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/2023.2.13f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56364
+Begin MonoManager ReloadAssembly
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/2023.2.13f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.003985 seconds.
+- Loaded All Assemblies, in  0.566 seconds
+Native extension for WindowsStandalone target not found
+Mono: successfully reloaded assembly
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+- Finished resetting the current domain, in  0.383 seconds
+Domain Reload Profiling: 947ms
+	BeginReloadAssembly (208ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (0ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (1ms)
+	RebuildCommonClasses (57ms)
+	RebuildNativeTypeToScriptingClass (23ms)
+	initialDomainReloadingComplete (55ms)
+	LoadAllAssembliesAndSetupDomain (221ms)
+		LoadAssemblies (205ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (218ms)
+			TypeCache.Refresh (217ms)
+				TypeCache.ScanAssembly (197ms)
+			BuildScriptInfoCaches (0ms)
+			ResolveRequiredComponents (1ms)
+	FinalizeReload (383ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (318ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (11ms)
+			SetLoadedEditorAssemblies (7ms)
+			BeforeProcessingInitializeOnLoad (7ms)
+			ProcessInitializeOnLoadAttributes (231ms)
+			ProcessInitializeOnLoadMethodAttributes (62ms)
+			AfterProcessingInitializeOnLoad (0ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (0ms)
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+========================================================================
+Worker process is ready to serve import requests
+Import Worker Mode flag is 0x00
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Begin MonoManager ReloadAssembly
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+Symbol file LoadedFromMemory doesn't match image C:\Users\Noureen\Final project\Library\PackageCache\com.unity.visualscripting@1.8.0\Editor\VisualScripting.Core\Dependencies\YamlDotNet\Unity.VisualScripting.YamlDotNet.dll
+Symbol file LoadedFromMemory doesn't match image C:\Users\Noureen\Final project\Library\PackageCache\com.unity.visualscripting@1.8.0\Editor\VisualScripting.Core\Dependencies\DotNetZip\Unity.VisualScripting.IonicZip.dll
+- Loaded All Assemblies, in  1.363 seconds
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Refreshing native plugins compatible for Editor in 4.20 ms, found 4 plugins.
+Native extension for WindowsStandalone target not found
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+[MODES] Loading mode Default (0) for mode-current-id-Final project
+Package Manager log level set to [2]
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.817 seconds
+Domain Reload Profiling: 3177ms
+	BeginReloadAssembly (443ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (8ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (38ms)
+	RebuildCommonClasses (55ms)
+	RebuildNativeTypeToScriptingClass (17ms)
+	initialDomainReloadingComplete (42ms)
+	LoadAllAssembliesAndSetupDomain (802ms)
+		LoadAssemblies (593ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (334ms)
+			TypeCache.Refresh (283ms)
+				TypeCache.ScanAssembly (263ms)
+			BuildScriptInfoCaches (38ms)
+			ResolveRequiredComponents (9ms)
+	FinalizeReload (1818ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (1602ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (3ms)
+			SetLoadedEditorAssemblies (6ms)
+			BeforeProcessingInitializeOnLoad (76ms)
+			ProcessInitializeOnLoadAttributes (1489ms)
+			ProcessInitializeOnLoadMethodAttributes (21ms)
+			AfterProcessingInitializeOnLoad (5ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (8ms)
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.34 seconds
+Refreshing native plugins compatible for Editor in 3.84 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 159 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 4986 unused Assets / (25.6 MB). Loaded Objects now: 5635.
+Memory consumption went from 192.8 MB to 167.2 MB.
+Total: 19.560300 ms (FindLiveObjects: 0.954900 ms CreateObjectMapping: 1.898300 ms MarkObjects: 7.703300 ms  DeleteObjects: 8.998200 ms)
+
+========================================================================
+Received Import Request.
+  Time since last request: 24731.046203 seconds.
+  path: Assets/Aztech Games/GemsAndCrystals/Prefabs/Gem_8.prefab
+  artifactKey: Guid(c0defd6224fef1145a4079fa846c5012) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Aztech Games/GemsAndCrystals/Prefabs/Gem_8.prefab using Guid(c0defd6224fef1145a4079fa846c5012) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '7bee768f7d7a8db8147d28a7b9ed1ac2') in 0.9288839 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000076 seconds.
+  path: Assets/Aztech Games/GemsAndCrystals/Prefabs/Gem_5.prefab
+  artifactKey: Guid(963481ec2a0a54643b56c479d3ef7676) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Aztech Games/GemsAndCrystals/Prefabs/Gem_5.prefab using Guid(963481ec2a0a54643b56c479d3ef7676) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'fe233e407ba8ec4d67f08b6d9dbdbfb8') in 0.3215887 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000115 seconds.
+  path: Assets/Aztech Games/GemsAndCrystals/Prefabs/Gem_4.prefab
+  artifactKey: Guid(551d6390020dd634fabefde9ddbe24c6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Aztech Games/GemsAndCrystals/Prefabs/Gem_4.prefab using Guid(551d6390020dd634fabefde9ddbe24c6) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '591e564829d90fc843074303dcc9b6b3') in 0.1706119 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Aztech Games/GemsAndCrystals/Prefabs/Crystal_4.prefab
+  artifactKey: Guid(3620c48edc0de674582c883112425cc6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Aztech Games/GemsAndCrystals/Prefabs/Crystal_4.prefab using Guid(3620c48edc0de674582c883112425cc6) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '74aea55cd6c2be386f7b93d711674754') in 0.0159173 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000066 seconds.
+  path: Assets/Aztech Games/GemsAndCrystals/Prefabs/Crystal_5.prefab
+  artifactKey: Guid(151eecbed00a6ad48b73ef06cce951a6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Aztech Games/GemsAndCrystals/Prefabs/Crystal_5.prefab using Guid(151eecbed00a6ad48b73ef06cce951a6) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '9133b4075f0426205c4775ae86f8e5ab') in 0.4029144 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000041 seconds.
+  path: Assets/Aztech Games/GemsAndCrystals/Prefabs/Gem_6.prefab
+  artifactKey: Guid(ca253c325cd287f4ea5a7f6f0aa115d9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Aztech Games/GemsAndCrystals/Prefabs/Gem_6.prefab using Guid(ca253c325cd287f4ea5a7f6f0aa115d9) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '581c013458ff93d08d0d838d1fa1baac') in 0.7445369 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/Aztech Games/GemsAndCrystals/Prefabs/Gem_10.prefab
+  artifactKey: Guid(0882c4282596b52488b74334ed1666d0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Aztech Games/GemsAndCrystals/Prefabs/Gem_10.prefab using Guid(0882c4282596b52488b74334ed1666d0) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '6404e297726c4913dd2547b06f24dab8') in 0.775511 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000092 seconds.
+  path: Assets/Aztech Games/GemsAndCrystals/Prefabs/Crystal_9.prefab
+  artifactKey: Guid(fa4d1ac2beb06c045856f333ad139fe5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Aztech Games/GemsAndCrystals/Prefabs/Crystal_9.prefab using Guid(fa4d1ac2beb06c045856f333ad139fe5) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '56048fbad3517cd935fa8ba76ca1cbd9') in 0.0178968 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000080 seconds.
+  path: Assets/Aztech Games/GemsAndCrystals/Prefabs/Gem_2.prefab
+  artifactKey: Guid(13aaeeead10512c42b0d32f42d048be6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Aztech Games/GemsAndCrystals/Prefabs/Gem_2.prefab using Guid(13aaeeead10512c42b0d32f42d048be6) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '89f22720ec2b30462e1dfdb8cd3f2736') in 0.5941785 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000094 seconds.
+  path: Assets/Aztech Games/GemsAndCrystals/Prefabs/Gem_7.prefab
+  artifactKey: Guid(ca9bf5e473d493040a615f987ebdbb7b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Aztech Games/GemsAndCrystals/Prefabs/Gem_7.prefab using Guid(ca9bf5e473d493040a615f987ebdbb7b) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '6a351fd0367afaae6dc90f7a565b7fd5') in 0.1211196 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000049 seconds.
+  path: Assets/Aztech Games/GemsAndCrystals/Prefabs/Crystal_3.prefab
+  artifactKey: Guid(e192b6a702d5cbd489fea373e80051d2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Aztech Games/GemsAndCrystals/Prefabs/Crystal_3.prefab using Guid(e192b6a702d5cbd489fea373e80051d2) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '93990ae9515a33a4af339d51ecd909af') in 0.1135647 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000082 seconds.
+  path: Assets/Aztech Games/GemsAndCrystals/Prefabs/Gem_3.prefab
+  artifactKey: Guid(a5546d86ac22976409c884ce52b27e50) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Aztech Games/GemsAndCrystals/Prefabs/Gem_3.prefab using Guid(a5546d86ac22976409c884ce52b27e50) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '4a27892cc9a9617953376820d20c805e') in 0.015865 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000014 seconds.
+  path: Assets/Aztech Games/GemsAndCrystals/Prefabs/Crystal_6.prefab
+  artifactKey: Guid(84e40f160d635e34480f97c9772e17ca) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Aztech Games/GemsAndCrystals/Prefabs/Crystal_6.prefab using Guid(84e40f160d635e34480f97c9772e17ca) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '850947f03d742c53f11c970af6ae02c9') in 0.0346623 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/Aztech Games/GemsAndCrystals/Prefabs/Gem.prefab
+  artifactKey: Guid(a81644c0d262ac94c8a78a4b54ee31ff) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Aztech Games/GemsAndCrystals/Prefabs/Gem.prefab using Guid(a81644c0d262ac94c8a78a4b54ee31ff) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '4dee45859bd48eacc00625a0e286d74a') in 0.1315569 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000047 seconds.
+  path: Assets/Aztech Games/GemsAndCrystals/Prefabs/Crystal_8.prefab
+  artifactKey: Guid(fa60e8d04726a2345a9bfd472b24bed2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Aztech Games/GemsAndCrystals/Prefabs/Crystal_8.prefab using Guid(fa60e8d04726a2345a9bfd472b24bed2) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'dc98bf8734bb3896597c5e36e9e7a8ba') in 0.0293204 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Aztech Games/GemsAndCrystals/Prefabs/Crystal_10.prefab
+  artifactKey: Guid(633c4b369b059cc44b556adcf3eee541) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Aztech Games/GemsAndCrystals/Prefabs/Crystal_10.prefab using Guid(633c4b369b059cc44b556adcf3eee541) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'ea55a9d0d7b13819360bee5da8391f86') in 0.1311949 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/Aztech Games/GemsAndCrystals/Prefabs/Gem_9.prefab
+  artifactKey: Guid(42a6e72d9aef5fe44acec7f2c5dae2ff) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Aztech Games/GemsAndCrystals/Prefabs/Gem_9.prefab using Guid(42a6e72d9aef5fe44acec7f2c5dae2ff) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '26fd203e606244cf70ae4a58e9916a91') in 0.0355588 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Aztech Games/GemsAndCrystals/Prefabs/Crystal_7.prefab
+  artifactKey: Guid(198fd054b594fb2459fd4e0adb9bdd53) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Aztech Games/GemsAndCrystals/Prefabs/Crystal_7.prefab using Guid(198fd054b594fb2459fd4e0adb9bdd53) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '2c0c45e7762f935e8d979f12a7c8744a') in 0.0815938 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 49.669894 seconds.
+  path: Assets/Aztech Games/GemsAndCrystals/Materials/Background.mat
+  artifactKey: Guid(f1066a07bc846524aa0cea055ef72598) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Aztech Games/GemsAndCrystals/Materials/Background.mat using Guid(f1066a07bc846524aa0cea055ef72598) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'fa7f34e3558bff1ea64b706b6e3cab51') in 0.068651 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 50.883482 seconds.
+  path: Assets/Aztech Games/GemsAndCrystals/Meshes/Crystal.fbx
+  artifactKey: Guid(3a8781e118a32974aa158a82867bb2c0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Aztech Games/GemsAndCrystals/Meshes/Crystal.fbx using Guid(3a8781e118a32974aa158a82867bb2c0) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'b9e2aa42a72d789949132ce311172af9') in 0.7038815 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 7
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/Aztech Games/GemsAndCrystals/Meshes/Gem_3.fbx
+  artifactKey: Guid(a618deb95cb51724697d265abd820367) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Aztech Games/GemsAndCrystals/Meshes/Gem_3.fbx using Guid(a618deb95cb51724697d265abd820367) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'af91662dd2832feb57d9cb1d990bf0af') in 0.1929661 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 7
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000094 seconds.
+  path: Assets/Aztech Games/GemsAndCrystals/Meshes/Gem_6.fbx
+  artifactKey: Guid(29487ea3d6fe22e4b990521955d13fea) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Aztech Games/GemsAndCrystals/Meshes/Gem_6.fbx using Guid(29487ea3d6fe22e4b990521955d13fea) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'f3f3216f194cc99b99aee6fc5c156145') in 0.0238056 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 7
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000199 seconds.
+  path: Assets/Aztech Games/GemsAndCrystals/Meshes/Gem_5.fbx
+  artifactKey: Guid(0145ac6c56dfb9247bcaa39460be839e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Aztech Games/GemsAndCrystals/Meshes/Gem_5.fbx using Guid(0145ac6c56dfb9247bcaa39460be839e) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'e717567022e2d2cd13cc43fa07ad5998') in 0.3006164 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 7
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000144 seconds.
+  path: Assets/Aztech Games/GemsAndCrystals/Meshes/Crystal_5.fbx
+  artifactKey: Guid(663f3b81f4d4a2748aecfda434674047) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Aztech Games/GemsAndCrystals/Meshes/Crystal_5.fbx using Guid(663f3b81f4d4a2748aecfda434674047) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '46fa04e97900801d05edb821aa26dee6') in 0.0169037 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 7
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000127 seconds.
+  path: Assets/Aztech Games/GemsAndCrystals/Meshes/Gem_8.fbx
+  artifactKey: Guid(2c2b0a21c5d01244fb918ddb6342738d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Aztech Games/GemsAndCrystals/Meshes/Gem_8.fbx using Guid(2c2b0a21c5d01244fb918ddb6342738d) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '37396a678824d8e2586429ef9ea696f7') in 0.0162929 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 7
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000105 seconds.
+  path: Assets/Aztech Games/GemsAndCrystals/Meshes/Crystal_10.fbx
+  artifactKey: Guid(26bf8da2feea1be4b95b4c4cd5e41ae3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Aztech Games/GemsAndCrystals/Meshes/Crystal_10.fbx using Guid(26bf8da2feea1be4b95b4c4cd5e41ae3) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '67f6c50f75c86a829d81cb83193a5174') in 0.0723107 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 7
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000150 seconds.
+  path: Assets/Aztech Games/GemsAndCrystals/Meshes/Gem_9.fbx
+  artifactKey: Guid(be18c80e74885e54fba83399a858e8ee) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Aztech Games/GemsAndCrystals/Meshes/Gem_9.fbx using Guid(be18c80e74885e54fba83399a858e8ee) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'f9e5fad1023ce1dc200205958ac97f20') in 0.0171336 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 7
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Aztech Games/GemsAndCrystals/Meshes/Gem_10.fbx
+  artifactKey: Guid(467860d2221106d40a9a7bc9aff877e7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Aztech Games/GemsAndCrystals/Meshes/Gem_10.fbx using Guid(467860d2221106d40a9a7bc9aff877e7) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '1aa3a8e08404c3931f2dd57f1c7b2aa2') in 0.0950715 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 7
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Aztech Games/GemsAndCrystals/Meshes/Gem_7.fbx
+  artifactKey: Guid(8a6fcbc4d1afe4d45af8f0a681a0f158) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Aztech Games/GemsAndCrystals/Meshes/Gem_7.fbx using Guid(8a6fcbc4d1afe4d45af8f0a681a0f158) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '691ea1f166764ca330a6a1fbb8b2bbcc') in 0.0169042 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 7
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000105 seconds.
+  path: Assets/Aztech Games/GemsAndCrystals/Meshes/Gem_4.fbx
+  artifactKey: Guid(a72954c451a469543b01b0894373de34) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Aztech Games/GemsAndCrystals/Meshes/Gem_4.fbx using Guid(a72954c451a469543b01b0894373de34) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'cbe5728503d0b26b1cb6f3f9b5b3dc36') in 0.0637329 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 7
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000091 seconds.
+  path: Assets/Aztech Games/GemsAndCrystals/Meshes/Gem.fbx
+  artifactKey: Guid(1caaa274d755dc14f9e81150ab254e9f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Aztech Games/GemsAndCrystals/Meshes/Gem.fbx using Guid(1caaa274d755dc14f9e81150ab254e9f) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'b6d6a547084d35088e70c954265a580c') in 0.037358 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 7
+
+========================================================================
+Received Import Request.
+  Time since last request: 2.113752 seconds.
+  path: Assets/Aztech Games/GemsAndCrystals/Texture/Tile.png
+  artifactKey: Guid(78d6aa444f321ee4e816829c97c038de) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Aztech Games/GemsAndCrystals/Texture/Tile.png using Guid(78d6aa444f321ee4e816829c97c038de) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'fa7e0f521e266f161805718c10499bc7') in 0.5724212 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 251.808250 seconds.
+  path: Assets/Aztech Games/GemsAndCrystals/Materials/Gems.mat
+  artifactKey: Guid(84ed54c3a3569bd42be6f8d944714e6d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Aztech Games/GemsAndCrystals/Materials/Gems.mat using Guid(84ed54c3a3569bd42be6f8d944714e6d) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '3218bc3e79233e3ff38356c25dc4529d') in 0.168251 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 29.666919 seconds.
+  path: Assets/YughuesFreePreciousMaterials/Materials/M_YFPrM_Coins.mat
+  artifactKey: Guid(3d965b359fc193448b1781b6e62c6a9a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/YughuesFreePreciousMaterials/Materials/M_YFPrM_Coins.mat using Guid(3d965b359fc193448b1781b6e62c6a9a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'ff8864a2ba7d1cb6ca77aae9c95c8554') in 0.3226911 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 4
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/YughuesFreePreciousMaterials/Materials/M_YFPrM_Jewelery.mat
+  artifactKey: Guid(94fc09b97bc341443b56680a8d180353) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/YughuesFreePreciousMaterials/Materials/M_YFPrM_Jewelery.mat using Guid(94fc09b97bc341443b56680a8d180353) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'f4e1abb5dfd416b01760deb823232862') in 0.2894621 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 5
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/YughuesFreePreciousMaterials/Materials/M_YFPrM_GoldCoins.mat
+  artifactKey: Guid(75f361cddf055bd4aa40c41f759a4ff6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/YughuesFreePreciousMaterials/Materials/M_YFPrM_GoldCoins.mat using Guid(75f361cddf055bd4aa40c41f759a4ff6) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'f5ec5d6b006df300b4716803db49d7bf') in 0.1116293 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 4
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000066 seconds.
+  path: Assets/YughuesFreePreciousMaterials/Materials/M_YFPrM_Medieval.mat
+  artifactKey: Guid(2d5f9cf51a977444fb00c30b933fd2a8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/YughuesFreePreciousMaterials/Materials/M_YFPrM_Medieval.mat using Guid(2d5f9cf51a977444fb00c30b933fd2a8) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '77490b9c4ef3c0cbfb436f28ab4d4ed9') in 0.0159674 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 5
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/YughuesFreePreciousMaterials/Materials/M_YFPrM_GoldBullions.mat
+  artifactKey: Guid(8cdc89a9bb9ddbe41a67c4e20cd45b4f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/YughuesFreePreciousMaterials/Materials/M_YFPrM_GoldBullions.mat using Guid(8cdc89a9bb9ddbe41a67c4e20cd45b4f) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '9884d60f190d2848fb88a3e8cbf31981') in 0.0168422 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 4
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/YughuesFreePreciousMaterials/Materials/M_YFPrM_DollarBills.mat
+  artifactKey: Guid(c5d44d79a6aeec14ea25508de42c9d83) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/YughuesFreePreciousMaterials/Materials/M_YFPrM_DollarBills.mat using Guid(c5d44d79a6aeec14ea25508de42c9d83) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'b5de5916b88acd968bba327955ad479c') in 0.0210559 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 5
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/YughuesFreePreciousMaterials/Materials/M_YFPrM_Diamonds.mat
+  artifactKey: Guid(41f057012fe98bf40a0772b17f0dc130) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/YughuesFreePreciousMaterials/Materials/M_YFPrM_Diamonds.mat using Guid(41f057012fe98bf40a0772b17f0dc130) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '0460b9e0013bacca1ccf820812934005') in 0.3825211 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 4
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/YughuesFreePreciousMaterials/Materials/M_YFPrM_Jewels.mat
+  artifactKey: Guid(555371b6f3102e544902a8abe51549c7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/YughuesFreePreciousMaterials/Materials/M_YFPrM_Jewels.mat using Guid(555371b6f3102e544902a8abe51549c7) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'e88eedffd855ce6261632f552eb49b10') in 0.1952683 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 4
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/YughuesFreePreciousMaterials/Materials/M_YFPrM_SilverShards.mat
+  artifactKey: Guid(185158931a25f9f4ba09b0f3dc7b32f3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/YughuesFreePreciousMaterials/Materials/M_YFPrM_SilverShards.mat using Guid(185158931a25f9f4ba09b0f3dc7b32f3) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'd74ef8b9259de01444e2cf7bc54e93e4') in 0.0266038 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 5
+
+Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
+AssetImportWorker is now disconnected from the server
+Process exiting
+Exiting without the bug reporter. Application will terminate with return code 0

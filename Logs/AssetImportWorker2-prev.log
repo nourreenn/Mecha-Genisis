@@ -1,0 +1,867 @@
+Using pre-set license
+Built from '2023.2/staging' branch; Version is '2023.2.13f1 (70197a359f36) revision 7346554'; Using compiler version '193431935'; Build Type 'Release'
+OS: 'Windows 10  (10.0.19045) 64bit Professional' Language: 'en' Physical Memory: 7985 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1, IsPro: 1
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\2023.2.13f1\Editor\Unity.exe
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorker2
+-projectPath
+C:/Users/Noureen/Final project
+-logFile
+Logs/AssetImportWorker2.log
+-srvPort
+51135
+-job-worker-count
+5
+-background-job-worker-count
+8
+-asset-garbage-collectors
+1
+Successfully changed project path to: C:/Users/Noureen/Final project
+C:/Users/Noureen/Final project
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gfx=262144"
+Player connection [17512] Host "[IP] 192.168.181.1 [Port] 0 [Flags] 2 [Guid] 2673351369 [EditorId] 2673351369 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-QTRG550) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" joined multi-casting on [225.0.0.222:54997]...
+Player connection [17512] Host "[IP] 192.168.181.1 [Port] 0 [Flags] 2 [Guid] 2673351369 [EditorId] 2673351369 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-QTRG550) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" joined alternative multi-casting on [225.0.0.222:34997]...
+JobSystem: Creating JobQueue using job-worker-count value 5
+[Physics::Module] Initialized MultithreadedJobDispatcher with 5 workers.
+Library Redirect Path: Library/
+Refreshing native plugins compatible for Editor in 6.76 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Initialize engine version: 2023.2.13f1 (70197a359f36)
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/2023.2.13f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/Users/Noureen/Final project/Assets
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: NVIDIA GeForce GTX 1650 (ID=0x1f99)
+    Vendor:   NVIDIA
+    VRAM:     3962 MB
+    Driver:   30.0.15.1272
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/2023.2.13f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/2023.2.13f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/2023.2.13f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56784
+Begin MonoManager ReloadAssembly
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/2023.2.13f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.003963 seconds.
+- Loaded All Assemblies, in  0.543 seconds
+Native extension for WindowsStandalone target not found
+Mono: successfully reloaded assembly
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+- Finished resetting the current domain, in  0.464 seconds
+Domain Reload Profiling: 1004ms
+	BeginReloadAssembly (177ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (0ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (1ms)
+	RebuildCommonClasses (52ms)
+	RebuildNativeTypeToScriptingClass (19ms)
+	initialDomainReloadingComplete (64ms)
+	LoadAllAssembliesAndSetupDomain (228ms)
+		LoadAssemblies (173ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (225ms)
+			TypeCache.Refresh (223ms)
+				TypeCache.ScanAssembly (205ms)
+			BuildScriptInfoCaches (0ms)
+			ResolveRequiredComponents (1ms)
+	FinalizeReload (464ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (381ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (10ms)
+			SetLoadedEditorAssemblies (6ms)
+			BeforeProcessingInitializeOnLoad (7ms)
+			ProcessInitializeOnLoadAttributes (275ms)
+			ProcessInitializeOnLoadMethodAttributes (82ms)
+			AfterProcessingInitializeOnLoad (0ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (0ms)
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+========================================================================
+Worker process is ready to serve import requests
+Import Worker Mode flag is 0x00
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Begin MonoManager ReloadAssembly
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+Symbol file LoadedFromMemory doesn't match image C:\Users\Noureen\Final project\Library\PackageCache\com.unity.visualscripting@1.8.0\Editor\VisualScripting.Core\Dependencies\YamlDotNet\Unity.VisualScripting.YamlDotNet.dll
+Symbol file LoadedFromMemory doesn't match image C:\Users\Noureen\Final project\Library\PackageCache\com.unity.visualscripting@1.8.0\Editor\VisualScripting.Core\Dependencies\DotNetZip\Unity.VisualScripting.IonicZip.dll
+- Loaded All Assemblies, in  1.802 seconds
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Refreshing native plugins compatible for Editor in 2.01 ms, found 4 plugins.
+Native extension for WindowsStandalone target not found
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+[MODES] Loading mode Default (0) for mode-current-id-Final project
+Package Manager log level set to [2]
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.764 seconds
+Domain Reload Profiling: 3552ms
+	BeginReloadAssembly (502ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (9ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (38ms)
+	RebuildCommonClasses (64ms)
+	RebuildNativeTypeToScriptingClass (24ms)
+	initialDomainReloadingComplete (60ms)
+	LoadAllAssembliesAndSetupDomain (1138ms)
+		LoadAssemblies (904ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (384ms)
+			TypeCache.Refresh (330ms)
+				TypeCache.ScanAssembly (312ms)
+			BuildScriptInfoCaches (40ms)
+			ResolveRequiredComponents (10ms)
+	FinalizeReload (1764ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (1480ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (3ms)
+			SetLoadedEditorAssemblies (6ms)
+			BeforeProcessingInitializeOnLoad (76ms)
+			ProcessInitializeOnLoadAttributes (1347ms)
+			ProcessInitializeOnLoadMethodAttributes (38ms)
+			AfterProcessingInitializeOnLoad (10ms)
+			EditorAssembliesLoaded (1ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (16ms)
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.75 seconds
+Refreshing native plugins compatible for Editor in 2.14 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 159 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 4985 unused Assets / (42.7 MB). Loaded Objects now: 5634.
+Memory consumption went from 192.2 MB to 149.5 MB.
+Total: 11.265100 ms (FindLiveObjects: 0.564900 ms CreateObjectMapping: 0.601600 ms MarkObjects: 4.472100 ms  DeleteObjects: 5.625300 ms)
+
+========================================================================
+Received Import Request.
+  Time since last request: 16660.307862 seconds.
+  path: Assets/Free_Rocks/Standard Assets/Effects/ImageEffects/Scripts/PostEffectsHelper.cs
+  artifactKey: Guid(50b03df8f04b5c441aaac5b7fccb4734) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Free_Rocks/Standard Assets/Effects/ImageEffects/Scripts/PostEffectsHelper.cs using Guid(50b03df8f04b5c441aaac5b7fccb4734) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'd771d98e3ec14d5d78a15b6087fa3b5d') in 0.2425318 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000097 seconds.
+  path: Assets/Free_Rocks/Standard Assets/Effects/LightFlares/Textures
+  artifactKey: Guid(0a0517c8f07c047f2965315b8dac81aa) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Free_Rocks/Standard Assets/Effects/LightFlares/Textures using Guid(0a0517c8f07c047f2965315b8dac81aa) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '1c02e8f186265abbfb6f6ab9b7a446b0') in 0.0363342 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000083 seconds.
+  path: Assets/Free_Rocks/Standard Assets/Effects/TessellationShaders/Models
+  artifactKey: Guid(0c309011180e934488a03e0a88190d11) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Free_Rocks/Standard Assets/Effects/TessellationShaders/Models using Guid(0c309011180e934488a03e0a88190d11) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'df4dbb4038830ebb77dc26965948c341') in 0.0153334 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000086 seconds.
+  path: Assets/Free_Rocks/demo/LightmapColor-1.exr
+  artifactKey: Guid(6f65dd71c2b204564b7c433d6a1426fa) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Free_Rocks/demo/LightmapColor-1.exr using Guid(6f65dd71c2b204564b7c433d6a1426fa) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '420bd233bd1cf33fab4a56295bdb9b35') in 0.5047918 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000163 seconds.
+  path: Assets/Free_Rocks/demo/Lightmap-12_comp_light.exr
+  artifactKey: Guid(9fe515ebd675e4f65b10495ab307c7c2) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Free_Rocks/demo/Lightmap-12_comp_light.exr using Guid(9fe515ebd675e4f65b10495ab307c7c2) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'd697b533a321f346e1fd8346443576a0') in 0.2464018 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000102 seconds.
+  path: Assets/Free_Rocks/demo/LightingData.asset
+  artifactKey: Guid(8ae2e86a4e85c415b9d7e53083c9b0d5) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Free_Rocks/demo/LightingData.asset using Guid(8ae2e86a4e85c415b9d7e53083c9b0d5) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter)Lighting data asset ‘LightingData’ is incompatible with the current Unity version. Please use Generate Lighting to rebuild the lighting data. Realtime Global Illumination cannot be used until the lighting data is rebuilt.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEditor.AssetDatabase:LoadMainAssetAtPath (string)
+UnityEditor.Search.AssetIndexer:IndexProperties (int&,string&,bool&)
+UnityEditor.Search.AssetIndexer:IndexDocument (string,bool)
+UnityEditor.Search.SearchIndexEntryImporter:OnImportAsset (UnityEditor.AssetImporters.AssetImportContext)
+UnityEditor.AssetImporters.ScriptedImporter:GenerateAssetData (UnityEditor.AssetImporters.AssetImportContext)
+
+[C:\build\output\unity\unity\Editor\Src\GI\Enlighten\LightingDataAsset.cpp line 408]
+
+Lighting data asset ‘LightingData’ is incompatible with the current Unity version because the scene it was baked for was not serialized. Please use Generate Lighting to rebuild the lighting data, or assign the target scene to the Lighting Data Asset in the inspector.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEditor.AssetDatabase:LoadMainAssetAtPath (string)
+UnityEditor.Search.AssetIndexer:IndexProperties (int&,string&,bool&)
+UnityEditor.Search.AssetIndexer:IndexDocument (string,bool)
+UnityEditor.Search.SearchIndexEntryImporter:OnImportAsset (UnityEditor.AssetImporters.AssetImportContext)
+UnityEditor.AssetImporters.ScriptedImporter:GenerateAssetData (UnityEditor.AssetImporters.AssetImportContext)
+
+[C:\build\output\unity\unity\Editor\Src\GI\Enlighten\LightingDataAsset.cpp line 416]
+
+ -> (artifact id: 'f6b6d1fcc0f772d54390677ffbda66af') in 0.0435303 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000130 seconds.
+  path: Assets/Free_Rocks/Standard Assets/Effects/ImageEffects/Shaders/ColorCorrectionSelective.shader
+  artifactKey: Guid(e515e0f94cefc4c0db54b45cba621544) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Free_Rocks/Standard Assets/Effects/ImageEffects/Shaders/ColorCorrectionSelective.shader using Guid(e515e0f94cefc4c0db54b45cba621544) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'f7bd6c32f86781d75d52fea613a142ad') in 0.1683343 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000056 seconds.
+  path: Assets/Free_Rocks/Standard Assets/Effects/ImageEffects/Shaders/_DepthOfField/DepthOfFieldScatter.shader
+  artifactKey: Guid(acd613035ff3e455e8abf23fdc8c8c24) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Free_Rocks/Standard Assets/Effects/ImageEffects/Shaders/_DepthOfField/DepthOfFieldScatter.shader using Guid(acd613035ff3e455e8abf23fdc8c8c24) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'a6edca6c1de92461687ee0c92dd95bd3') in 0.0586205 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000288 seconds.
+  path: Assets/Free_Rocks/demo/Lightmap-1_comp_light.exr
+  artifactKey: Guid(9976aaf0c53b042cb924b1d80c8fa7fa) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Free_Rocks/demo/Lightmap-1_comp_light.exr using Guid(9976aaf0c53b042cb924b1d80c8fa7fa) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '9b4895c1665d064b4b7b520cf40bcc99') in 0.5749905 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000207 seconds.
+  path: Assets/Free_Rocks/Standard Assets/Effects/ImageEffects/Shaders/NoiseAndGrain.shader
+  artifactKey: Guid(b0249d8c935344451aa4de6db76f0688) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Free_Rocks/Standard Assets/Effects/ImageEffects/Shaders/NoiseAndGrain.shader using Guid(b0249d8c935344451aa4de6db76f0688) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '0cadfca87a86ff441183a82c1918e253') in 0.1186706 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000168 seconds.
+  path: Assets/Free_Rocks/demo/Lightmap-10_comp_dir.png
+  artifactKey: Guid(ed95fcd02dada487f8c3438482715436) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Free_Rocks/demo/Lightmap-10_comp_dir.png using Guid(ed95fcd02dada487f8c3438482715436) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'f51595f4b557795f9093099fc60ef53f') in 0.332249 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000361 seconds.
+  path: Assets/Free_Rocks/Standard Assets/Effects/ToonShading/Materials
+  artifactKey: Guid(280da6451a1e556438ce789a0d7e1f65) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Free_Rocks/Standard Assets/Effects/ToonShading/Materials using Guid(280da6451a1e556438ce789a0d7e1f65) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '0f94053965af58848c65825b88dc57cd') in 0.0099579 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000196 seconds.
+  path: Assets/Free_Rocks/demo/LightmapScale-7.exr
+  artifactKey: Guid(dfbc570a4e0f64a4d8596e79475de90c) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Free_Rocks/demo/LightmapScale-7.exr using Guid(dfbc570a4e0f64a4d8596e79475de90c) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '0d75498758e6a8a15a7cff1de36c0a0d') in 0.2904077 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000226 seconds.
+  path: Assets/Free_Rocks/Standard Assets/Effects/ImageEffects/Shaders/_DepthOfField/TiltShiftHdrLensBlur.shader
+  artifactKey: Guid(bf34d2a25450349699e8ae6456fa7ca9) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Free_Rocks/Standard Assets/Effects/ImageEffects/Shaders/_DepthOfField/TiltShiftHdrLensBlur.shader using Guid(bf34d2a25450349699e8ae6456fa7ca9) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'ff01b8a464ee0c6e0611227db6172876') in 0.0317189 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000215 seconds.
+  path: Assets/Free_Rocks/Standard Assets/Effects/ImageEffects/Shaders/Contrast Stretch/Adaptation.shader
+  artifactKey: Guid(257bc83cbeb544540bd0e558aa9b1383) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Free_Rocks/Standard Assets/Effects/ImageEffects/Shaders/Contrast Stretch/Adaptation.shader using Guid(257bc83cbeb544540bd0e558aa9b1383) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '35de75a24cca16d62f145964c8794f87') in 0.0167503 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000184 seconds.
+  path: Assets/Free_Rocks/Standard Assets/Effects/ImageEffects/Shaders/Contrast Stretch/MinMaxReduction.shader
+  artifactKey: Guid(57b33a14b6d5347c5a85c36f6cb3b280) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Free_Rocks/Standard Assets/Effects/ImageEffects/Shaders/Contrast Stretch/MinMaxReduction.shader using Guid(57b33a14b6d5347c5a85c36f6cb3b280) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '6f54dd0c799ac02c0f213e066821ef0e') in 0.1995277 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000186 seconds.
+  path: Assets/Free_Rocks/Standard Assets/Skyboxes
+  artifactKey: Guid(656c6792987b24a52b3b5ebb358aae13) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Free_Rocks/Standard Assets/Skyboxes using Guid(656c6792987b24a52b3b5ebb358aae13) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'cc5b5bc46b469a9b7eecd7ed895be56b') in 0.0510931 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000191 seconds.
+  path: Assets/Free_Rocks/demo/LightmapColor-2.exr
+  artifactKey: Guid(1caebddcbb4c94a5885ba9a5eaaafd5e) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Free_Rocks/demo/LightmapColor-2.exr using Guid(1caebddcbb4c94a5885ba9a5eaaafd5e) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '630ace7c6e04a82415cdbe5b5831ab81') in 0.6099831 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000284 seconds.
+  path: Assets/Free_Rocks/demo/Lightmap-15_comp_dir.png
+  artifactKey: Guid(d6dd643cc1c604121bae88944ca5c627) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Free_Rocks/demo/Lightmap-15_comp_dir.png using Guid(d6dd643cc1c604121bae88944ca5c627) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '64aa4b1a544223ff69b320983ac8bde7') in 0.0673233 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000075 seconds.
+  path: Assets/Free_Rocks/demo/Lightmap-14_comp_light.exr
+  artifactKey: Guid(d562b75832c82407d9dfefaf137020fb) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Free_Rocks/demo/Lightmap-14_comp_light.exr using Guid(d562b75832c82407d9dfefaf137020fb) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'ff79a4546a8e6962f99efaf52b2729a5') in 0.1736943 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.240360 seconds.
+  path: Assets/Free_Rocks/Standard Assets/Effects/LightFlares/Materials/Flare50mm.mat
+  artifactKey: Guid(a6dbb96b9d112024d000e929e39e7c39) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Free_Rocks/Standard Assets/Effects/LightFlares/Materials/Flare50mm.mat using Guid(a6dbb96b9d112024d000e929e39e7c39) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'c1a2aea680030beef2f31b9497b67bfc') in 0.2791827 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Free_Rocks/demo/LightmapColor-6.exr
+  artifactKey: Guid(9a332e50dbde644049670b77a0fccd44) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Free_Rocks/demo/LightmapColor-6.exr using Guid(9a332e50dbde644049670b77a0fccd44) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '051f1f53ee3127b8f97815cd183e99e9') in 0.0325129 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000112 seconds.
+  path: Assets/Free_Rocks/Standard Assets/Effects/ImageEffects/Textures/VignetteMask.png
+  artifactKey: Guid(95ef4804fe0be4c999ddaa383536cde8) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Free_Rocks/Standard Assets/Effects/ImageEffects/Textures/VignetteMask.png using Guid(95ef4804fe0be4c999ddaa383536cde8) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'be28b93be03af7a07b3fa7262e52e629') in 0.038184 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000148 seconds.
+  path: Assets/Free_Rocks/Standard Assets/Effects/TessellationShaders/Textures/CliffHeight.png
+  artifactKey: Guid(17da6d53ec93a0444bd0f751b1d02477) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Free_Rocks/Standard Assets/Effects/TessellationShaders/Textures/CliffHeight.png using Guid(17da6d53ec93a0444bd0f751b1d02477) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '892bf5750ce8fd37ae377f5a10b86089') in 0.3651409 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000179 seconds.
+  path: Assets/Free_Rocks/demo/Lightmap-9_comp_dir.png
+  artifactKey: Guid(133d61185f4954f44a2bc9a00efc76e6) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Free_Rocks/demo/Lightmap-9_comp_dir.png using Guid(133d61185f4954f44a2bc9a00efc76e6) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '87a7d9653241cc555495c08353d8f8a3') in 0.2097043 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000194 seconds.
+  path: Assets/Free_Rocks/Standard Assets/Effects/TessellationShaders/Materials
+  artifactKey: Guid(6deddaccf56ed5f47806946aed94d2c9) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Free_Rocks/Standard Assets/Effects/TessellationShaders/Materials using Guid(6deddaccf56ed5f47806946aed94d2c9) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '15bf2aee74ebff0d5c384349ebfff619') in 0.0117916 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000193 seconds.
+  path: Assets/Free_Rocks/Standard Assets/Effects/LightFlares/Materials
+  artifactKey: Guid(4ca8e16c3e0ab45e69aef7738ef77d3a) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Free_Rocks/Standard Assets/Effects/LightFlares/Materials using Guid(4ca8e16c3e0ab45e69aef7738ef77d3a) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'd3c2b4597b55b7f57cfcb37c632748bc') in 0.5304845 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000105 seconds.
+  path: Assets/Free_Rocks/demo/LightmapColor-4.exr
+  artifactKey: Guid(c2f277132c6c34f3ba8c57a5b42b85ef) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Free_Rocks/demo/LightmapColor-4.exr using Guid(c2f277132c6c34f3ba8c57a5b42b85ef) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '774aa713b81dd298bac6924481956d38') in 0.3167185 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000348 seconds.
+  path: Assets/Free_Rocks/_models/ground.fbx
+  artifactKey: Guid(88bd3864cf0054892a28b21f3464d8f5) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Free_Rocks/_models/ground.fbx using Guid(88bd3864cf0054892a28b21f3464d8f5) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'a0619b3cfa14cb2c08c17aaaa29ab2f9') in 0.1078835 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 7
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Free_Rocks/Standard Assets/Effects/ImageEffects/Scripts/BloomOptimized.cs
+  artifactKey: Guid(4975a6e437fc3b149a8cd508ce5bdd69) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Free_Rocks/Standard Assets/Effects/ImageEffects/Scripts/BloomOptimized.cs using Guid(4975a6e437fc3b149a8cd508ce5bdd69) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '6b2334b0bf35bc7214fa7e2a1212dc2f') in 0.1695017 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000208 seconds.
+  path: Assets/Free_Rocks/_textures
+  artifactKey: Guid(5a659692482cb4e0fab9ad8e138f7518) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Free_Rocks/_textures using Guid(5a659692482cb4e0fab9ad8e138f7518) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'db343c0f59bae89663bd67085c3886cf') in 0.010135 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000202 seconds.
+  path: Assets/Free_Rocks/demo/Lightmap-13_comp_light.exr
+  artifactKey: Guid(38ae39ab7229f472c8e024f1dd1a6f12) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Free_Rocks/demo/Lightmap-13_comp_light.exr using Guid(38ae39ab7229f472c8e024f1dd1a6f12) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'cebc4b5d63641de8a3686f6de15a9e24') in 0.1397477 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000093 seconds.
+  path: Assets/Free_Rocks/Standard Assets/Effects/ImageEffects/Scripts/Triangles.cs
+  artifactKey: Guid(18b91636de2ba3445913e4cf38528dc8) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Free_Rocks/Standard Assets/Effects/ImageEffects/Scripts/Triangles.cs using Guid(18b91636de2ba3445913e4cf38528dc8) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '76d54a6cf33280c12caaeae0a863f4a6') in 0.1777618 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000190 seconds.
+  path: Assets/Free_Rocks/Standard Assets/Effects/ImageEffects/Shaders/ColorCorrectionCurvesSimple.shader
+  artifactKey: Guid(438ddd58d82c84d9eb1fdc56111702e1) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Free_Rocks/Standard Assets/Effects/ImageEffects/Shaders/ColorCorrectionCurvesSimple.shader using Guid(438ddd58d82c84d9eb1fdc56111702e1) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'f24c4a66b3c516077b8db3bd24827e83') in 0.0187031 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000100 seconds.
+  path: Assets/PillarsPack/Prefabs/Pilars/wire2.prefab
+  artifactKey: Guid(7f1cd2d3c0c03b643be6fa67b70bb72f) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/PillarsPack/Prefabs/Pilars/wire2.prefab using Guid(7f1cd2d3c0c03b643be6fa67b70bb72f) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '7113598a3dabad19394bc0126524d2d9') in 0.3298277 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 7
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/Free_Rocks/Standard Assets/Effects/ImageEffects/Scripts/DepthOfField.cs
+  artifactKey: Guid(bd70d448b18cfbc46af26466f752332c) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Free_Rocks/Standard Assets/Effects/ImageEffects/Scripts/DepthOfField.cs using Guid(bd70d448b18cfbc46af26466f752332c) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '3272ff912c8e5e5c105bcf413077aa02') in 0.0129021 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000218 seconds.
+  path: Assets/PillarsPack/Prefabs/Pilars/PilarConcreteT.prefab
+  artifactKey: Guid(1c1610f739707a240b90c7f128f4a2b8) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/PillarsPack/Prefabs/Pilars/PilarConcreteT.prefab using Guid(1c1610f739707a240b90c7f128f4a2b8) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '81e0502ae92135082155969a2e69786c') in 0.098968 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/PillarsPack/Prefabs/Pilars/PilarConcreteV.prefab
+  artifactKey: Guid(2a5d397ed53d18f44909235dfc38b78a) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/PillarsPack/Prefabs/Pilars/PilarConcreteV.prefab using Guid(2a5d397ed53d18f44909235dfc38b78a) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'd97b72444bf4e6ac691239406df1cf5c') in 0.0616439 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 13
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/PillarsPack/Textures/Albedo
+  artifactKey: Guid(39c251998439d7e498dd22a06be436ac) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/PillarsPack/Textures/Albedo using Guid(39c251998439d7e498dd22a06be436ac) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'bfa036274da7eb1eb12097bf43f40c5a') in 0.0228833 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000100 seconds.
+  path: Assets/Free_Rocks/Standard Assets/Effects/ImageEffects/Shaders/_BloomAndFlares/BlendForBloom.shader
+  artifactKey: Guid(7856cbff0a0ca45c787d5431eb805bb0) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Free_Rocks/Standard Assets/Effects/ImageEffects/Shaders/_BloomAndFlares/BlendForBloom.shader using Guid(7856cbff0a0ca45c787d5431eb805bb0) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'f217aa65fd3cba65beda230f1a9e1fff') in 0.0210452 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000120 seconds.
+  path: Assets/PillarsPack/Prefabs/Pilars/PilarConcreteWoodT.prefab
+  artifactKey: Guid(2161ebcbc2ca5a646b9cf71ecbe2df8f) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/PillarsPack/Prefabs/Pilars/PilarConcreteWoodT.prefab using Guid(2161ebcbc2ca5a646b9cf71ecbe2df8f) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '6017028073adb41366f35201565c405e') in 0.0419943 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/PillarsPack/pillar.unity
+  artifactKey: Guid(e967148563750a54188d7306e0e4a612) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/PillarsPack/pillar.unity using Guid(e967148563750a54188d7306e0e4a612) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'da63b6c69f77f2d9cdd8d4d91cf555b2') in 0.0249971 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000154 seconds.
+  path: Assets/PillarsPack/Textures/Albedo/TexturesCom_Concrete_Base8_2x2_1K_albedo.tif
+  artifactKey: Guid(10a3f4f93b2a03543afa84142dda6cac) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/PillarsPack/Textures/Albedo/TexturesCom_Concrete_Base8_2x2_1K_albedo.tif using Guid(10a3f4f93b2a03543afa84142dda6cac) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'd0dd145deb4e4865ddf8e7133e65b53c') in 0.0290022 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000140 seconds.
+  path: Assets/PillarsPack/Prefabs/Pilars/wire4.prefab
+  artifactKey: Guid(def206c1ecea68245803aacf2603ee7b) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/PillarsPack/Prefabs/Pilars/wire4.prefab using Guid(def206c1ecea68245803aacf2603ee7b) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '1fb835c9fef0b395edd94c90caedd51f') in 0.1929126 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 7
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/PillarsPack/Textures/Normal maps/Wood_End_normal.tif
+  artifactKey: Guid(172ddc7c2fafff1428c4bcbf6640ed63) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/PillarsPack/Textures/Normal maps/Wood_End_normal.tif using Guid(172ddc7c2fafff1428c4bcbf6640ed63) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '88f83eeb2e00496df621f1260a8004a0') in 0.183755 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000038 seconds.
+  path: Assets/Free_Rocks/Standard Assets/Effects/Projectors/Shaders/ProjectorMultiply.shader
+  artifactKey: Guid(01a668cc78047034a8a0c5ca2d24c6f7) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Free_Rocks/Standard Assets/Effects/Projectors/Shaders/ProjectorMultiply.shader using Guid(01a668cc78047034a8a0c5ca2d24c6f7) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '6cb4a7cf63e434f7490fd197c8af5d2c') in 0.1052839 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000094 seconds.
+  path: Assets/PillarsPack/Textures/Normal maps/TexturesCom_Concrete_Base8_2x2_1K_normal.tif
+  artifactKey: Guid(eb5a3c3330135894ba84b02a9d2eee4b) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/PillarsPack/Textures/Normal maps/TexturesCom_Concrete_Base8_2x2_1K_normal.tif using Guid(eb5a3c3330135894ba84b02a9d2eee4b) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'a8841dc187bae27875d3323ddebce8d5') in 0.0716461 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000105 seconds.
+  path: Assets/PillarsPack/Prefabs
+  artifactKey: Guid(53590218e2a932f4da0f32e35b29c7d9) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/PillarsPack/Prefabs using Guid(53590218e2a932f4da0f32e35b29c7d9) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'aadc592fa31c55353ce970fe1adaaa18') in 0.0154223 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000060 seconds.
+  path: Assets/PillarsPack/Textures/roughness/WoodR.tif
+  artifactKey: Guid(915e2ad7859fe064199ed74d4ad9e5cb) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/PillarsPack/Textures/roughness/WoodR.tif using Guid(915e2ad7859fe064199ed74d4ad9e5cb) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '1eeba26d1c30d71d177cb1fd21a52efe') in 0.0505504 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000130 seconds.
+  path: Assets/PillarsPack/Materials/OldWoodEnd.mat
+  artifactKey: Guid(9450da410aab0124489ff0a5cb807645) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/PillarsPack/Materials/OldWoodEnd.mat using Guid(9450da410aab0124489ff0a5cb807645) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '3a9bdda10b70ceed81bbb4fa668c2a38') in 0.1439432 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 4
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/PillarsPack/Prefabs/Pilars
+  artifactKey: Guid(c55bac56b9b2a4448b24d8b4784e57ac) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/PillarsPack/Prefabs/Pilars using Guid(c55bac56b9b2a4448b24d8b4784e57ac) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'adbe7f7919234ef920d85b97ab0b0e10') in 0.0150184 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000101 seconds.
+  path: Assets/PillarsPack/Textures/Occlusion/Paint_Ruste_ao.tif
+  artifactKey: Guid(adcee870e4a62c141929e4e963cdc9eb) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/PillarsPack/Textures/Occlusion/Paint_Ruste_ao.tif using Guid(adcee870e4a62c141929e4e963cdc9eb) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '1f86ba96b975c1d7e3e3908f451f111d') in 0.138387 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000142 seconds.
+  path: Assets/PillarsPack/Materials/OldWood.mat
+  artifactKey: Guid(ac3ceb12a49bad749a474c20c5140d25) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/PillarsPack/Materials/OldWood.mat using Guid(ac3ceb12a49bad749a474c20c5140d25) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'f4c348d54a139da1bf85974e6dbd53ba') in 0.0861274 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 5
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/PillarsPack/Textures/Normal maps
+  artifactKey: Guid(d212c5b2dea8c3c4b9f44ec9bc821152) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/PillarsPack/Textures/Normal maps using Guid(d212c5b2dea8c3c4b9f44ec9bc821152) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'e0efad4995982f9b1382ce2310e143ff') in 0.0134829 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000159 seconds.
+  path: Assets/PillarsPack/Textures/Albedo/WoodDiffuse.tif
+  artifactKey: Guid(a4a9b95187d1dc540951467a2db4f04b) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/PillarsPack/Textures/Albedo/WoodDiffuse.tif using Guid(a4a9b95187d1dc540951467a2db4f04b) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '14b809cfecc857f044e237870189e3c0') in 0.2335013 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000126 seconds.
+  path: Assets/Stylized Weapon Pack/M4 Scoped Assault Rifle/Materials/Dust.mat
+  artifactKey: Guid(f6b63f8bae0764f4083957642f7f967a) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Stylized Weapon Pack/M4 Scoped Assault Rifle/Materials/Dust.mat using Guid(f6b63f8bae0764f4083957642f7f967a) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '388f241d54b221b076add7b49ce00a5c') in 0.0670825 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000082 seconds.
+  path: Assets/Stylized Weapon Pack/M4 Scoped Assault Rifle/Materials/Example Scene Background.mat
+  artifactKey: Guid(bf78829e63610dc40a8f91c02d4f755f) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Stylized Weapon Pack/M4 Scoped Assault Rifle/Materials/Example Scene Background.mat using Guid(bf78829e63610dc40a8f91c02d4f755f) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'f5286f596b2a223a42ee4dae77e74d36') in 0.0208711 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000181 seconds.
+  path: Assets/Stylized Weapon Pack/M4 Scoped Assault Rifle/Prefabs
+  artifactKey: Guid(ca373da0bcc5dc1478653004cd5da4d2) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Stylized Weapon Pack/M4 Scoped Assault Rifle/Prefabs using Guid(ca373da0bcc5dc1478653004cd5da4d2) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '042804c50c9b240c20bfd3e67b53ebf3') in 0.0157181 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000080 seconds.
+  path: Assets/Characters/ThirdPersonCharacter/Animator/ThirdPersonAnimatorController.controller
+  artifactKey: Guid(e2cf68ff4b1ffda45a77f7307dd789b9) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Characters/ThirdPersonCharacter/Animator/ThirdPersonAnimatorController.controller using Guid(e2cf68ff4b1ffda45a77f7307dd789b9) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '2ab5b57bf93be5152e57154f83c465c4') in 0.0802855 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 52
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/PillarsPack/Prefabs/Pilars/PilarConcreteWood.prefab
+  artifactKey: Guid(fbcbb7040a4f731448fe8d7701578c58) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/PillarsPack/Prefabs/Pilars/PilarConcreteWood.prefab using Guid(fbcbb7040a4f731448fe8d7701578c58) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '6b571386206636faa715302fed7e0a3a') in 0.4885658 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/Free_Rocks/demo/Lightmap-7_comp_light.exr
+  artifactKey: Guid(d2d390d6bff4e4f289d6b41c5396ecbb) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Free_Rocks/demo/Lightmap-7_comp_light.exr using Guid(d2d390d6bff4e4f289d6b41c5396ecbb) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'a4d3c93ed73fe21002fd6ec679cd3b65') in 0.1035304 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000184 seconds.
+  path: Assets/PillarsPack/Textures/Occlusion/TexturesCom_Concrete_Base8_2x2_1K_ao.tif
+  artifactKey: Guid(3900f2a716bcb8443827f3a7575d949a) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/PillarsPack/Textures/Occlusion/TexturesCom_Concrete_Base8_2x2_1K_ao.tif using Guid(3900f2a716bcb8443827f3a7575d949a) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '363ec67e6abf70d39fb4612ffff71d86') in 0.0250039 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000182 seconds.
+  path: Assets/PillarsPack/Materials/ConcreteOld.mat
+  artifactKey: Guid(497e264877f93e54aaef6d9ad65d57c9) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/PillarsPack/Materials/ConcreteOld.mat using Guid(497e264877f93e54aaef6d9ad65d57c9) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'a35de970d8cbe91bb926c5cf733856c2') in 0.5828773 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 6
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/PillarsPack/Textures/Albedo/Difuse_forestgrass.png
+  artifactKey: Guid(725f1dcf3f1242743988ae8418a524a9) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/PillarsPack/Textures/Albedo/Difuse_forestgrass.png using Guid(725f1dcf3f1242743988ae8418a524a9) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '8e464c1934559281cf99a1528bc87240') in 0.01982 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000182 seconds.
+  path: Assets/PillarsPack/Textures/Normal maps/Paint_Ruste_normal.tif
+  artifactKey: Guid(d6ee698067f07bb42a5963e386c9e574) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/PillarsPack/Textures/Normal maps/Paint_Ruste_normal.tif using Guid(d6ee698067f07bb42a5963e386c9e574) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '3fe0f383be61312b9a7900d1210169d0') in 0.1931355 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000211 seconds.
+  path: Assets/Free_Rocks/Standard Assets/Effects/Projectors/Prefabs
+  artifactKey: Guid(b6b64336cd6795c4daf856f275c23f7c) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Free_Rocks/Standard Assets/Effects/Projectors/Prefabs using Guid(b6b64336cd6795c4daf856f275c23f7c) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'c710a61838526cef81a85f29fb1e0db7') in 0.0104802 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000192 seconds.
+  path: Assets/Stylized Weapon Pack/M4 Scoped Assault Rifle/Textures/Dust.png
+  artifactKey: Guid(1f882f7cd12ec924c812328b3cf2ae17) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Stylized Weapon Pack/M4 Scoped Assault Rifle/Textures/Dust.png using Guid(1f882f7cd12ec924c812328b3cf2ae17) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'b892c9a154f018bfcd001cd172ee61bd') in 0.0233224 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000168 seconds.
+  path: Assets/Free_Rocks/demo/Lightmap-8_comp_light.exr
+  artifactKey: Guid(061f5279f988f4760a30dc6b57a5c4d5) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Free_Rocks/demo/Lightmap-8_comp_light.exr using Guid(061f5279f988f4760a30dc6b57a5c4d5) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '9797c9fe31198e34af54e5c0ebd7d122') in 0.1859551 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000218 seconds.
+  path: Assets/PillarsPack/Textures/Normal maps/WoodNormal.tif
+  artifactKey: Guid(a5d9eacfa443f994296424ed96e83310) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/PillarsPack/Textures/Normal maps/WoodNormal.tif using Guid(a5d9eacfa443f994296424ed96e83310) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '2b1c7523c17d692b3cf68f2013e2e1e0') in 0.0935797 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000301 seconds.
+  path: Assets/PillarsPack/Materials/wire.mat
+  artifactKey: Guid(4c08d9ec87761fd4686c574c0274bffb) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/PillarsPack/Materials/wire.mat using Guid(4c08d9ec87761fd4686c574c0274bffb) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'e455a914875423a512959b1d39370ab3') in 0.0921112 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Prepare
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Begin MonoManager ReloadAssembly
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+Symbol file LoadedFromMemory doesn't match image C:\Users\Noureen\Final project\Library\PackageCache\com.unity.visualscripting@1.8.0\Editor\VisualScripting.Core\Dependencies\YamlDotNet\Unity.VisualScripting.YamlDotNet.dll
+Symbol file LoadedFromMemory doesn't match image C:\Users\Noureen\Final project\Library\PackageCache\com.unity.visualscripting@1.8.0\Editor\VisualScripting.Core\Dependencies\DotNetZip\Unity.VisualScripting.IonicZip.dll
+- Loaded All Assemblies, in  2.555 seconds
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Refreshing native plugins compatible for Editor in 2.29 ms, found 4 plugins.
+Native extension for WindowsStandalone target not found
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+[MODES] Loading mode Default (0) for mode-current-id-Final project
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.932 seconds
+Domain Reload Profiling: 3485ms
+	BeginReloadAssembly (1011ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (7ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (60ms)
+	RebuildCommonClasses (43ms)
+	RebuildNativeTypeToScriptingClass (18ms)
+	initialDomainReloadingComplete (31ms)
+	LoadAllAssembliesAndSetupDomain (1449ms)
+		LoadAssemblies (1857ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (232ms)
+			TypeCache.Refresh (8ms)
+				TypeCache.ScanAssembly (0ms)
+			BuildScriptInfoCaches (211ms)
+			ResolveRequiredComponents (10ms)
+	FinalizeReload (932ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (709ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (3ms)
+			SetLoadedEditorAssemblies (6ms)
+			BeforeProcessingInitializeOnLoad (75ms)
+			ProcessInitializeOnLoadAttributes (592ms)
+			ProcessInitializeOnLoadMethodAttributes (27ms)
+			AfterProcessingInitializeOnLoad (6ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (12ms)
+Refreshing native plugins compatible for Editor in 5.47 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 26 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 4984 unused Assets / (24.3 MB). Loaded Objects now: 5638.
+Memory consumption went from 164.8 MB to 140.5 MB.
+Total: 12.756200 ms (FindLiveObjects: 1.025600 ms CreateObjectMapping: 0.902900 ms MarkObjects: 5.197400 ms  DeleteObjects: 5.628500 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
+AssetImportWorker is now disconnected from the server
+Process exiting
+Exiting without the bug reporter. Application will terminate with return code 0
